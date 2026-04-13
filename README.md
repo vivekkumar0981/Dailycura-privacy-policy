@@ -1,46 +1,57 @@
-# Torvex Privacy Policy
+# Daily Cura Privacy Policy
 
 **Last updated: February 20, 2026**
 
-This Privacy Policy explains how **Torvex** (“we”, “us”) collects, uses, and shares information when you use the Torvex mobile application (the “App”).
+This Privacy Policy explains how **Daily Cura** (“we”, “us”) collects, uses, and shares information when you use the Daily Cura mobile application (the “App”).
 
 ---
 
 ## 1. Overview
 
-This Privacy Policy applies to the Torvex app and describes our practices regarding the information we collect, use, and disclose in connection with the App.
+Daily Cura is a routine and daily organization app that can help you plan categories (such as health, study, fitness, work, home), schedules, reminders, and notes. This Privacy Policy describes our practices for information collected in connection with the App.
 
 ---
 
 ## 2. Information You Provide
 
-The App stores information you enter, such as:
+The App stores information you choose to enter or upload, such as:
 
-- Routine names, schedules, reminders, and notes  
-- If you sign in, we may also store basic profile details such as your email address and name (if you provide it)  
-- Family and sharing-related data you choose to add (e.g. family members, access keys)
+- Routine names, categories, schedules, reminders, tasks, and notes  
+- Optional wellness or lifestyle tracking details you choose to add (for example, habit progress or routine-related notes)  
+- If you sign in, basic account details such as your email address and name (if provided)  
+- Family, group, or sharing-related data you choose to add (for example, family members, shared routines, access keys/invites)
+
+**Daily Cura is not a medical service.** Please do not enter highly sensitive medical information unless you are comfortable storing it in the App.
 
 ---
 
 ## 3. Information Collected Automatically
 
-The App and our service providers may collect technical information such as device and app identifiers, IP address, crash logs, and usage events. This helps us keep the App reliable and improve performance.
+The App and our service providers may collect certain technical information automatically, such as:
+
+- Device and app identifiers  
+- IP address and approximate location derived from IP (where applicable)  
+- Crash logs, performance diagnostics, and error reports  
+- Basic usage events (for example, screens viewed or feature interactions)
+
+We use this information to operate the App, improve stability, and understand feature performance.
 
 ---
 
 ## 4. Ads and Advertising Identifiers
 
-The App does not show ads at this time and does not use advertising identifiers for advertising or attribution.
+Daily Cura does not show ads at this time and does not use advertising identifiers for advertising or attribution.
 
 ---
 
 ## 5. How We Use Information
 
-We use the information we collect to:
+We use information to:
 
-- Provide core features (such as reminders and sync)  
-- Maintain security and troubleshoot issues  
-- Personalize your experience  
+- Provide core features (creating routines/categories, reminders, sync, sharing where enabled)  
+- Authenticate users and maintain accounts (if sign-in is used)  
+- Maintain security, prevent abuse, and troubleshoot issues  
+- Improve and personalize the App experience (for example, making features work better based on usage patterns)
 
 ---
 
@@ -48,32 +59,37 @@ We use the information we collect to:
 
 We may share information with:
 
-- **Service providers** that help operate the App (such as Google Firebase for authentication and storage)  
-- **Authorities or others** when required by law or to protect users and the App  
+- **Service providers** that help us run the App (for example, Google Firebase for authentication, databases/storage, and crash/performance monitoring)  
+- **Authorities or others** when required by law, or to protect users, the public, and the App (for example, fraud prevention or security incidents)
+
+We do not sell your personal information.
 
 ---
 
 ## 7. Data Retention and Deletion
 
-We retain data as long as needed to provide the App. You may request deletion of your account and associated data by contacting us. Some information may be retained where required by law or for legitimate business purposes (for example, security or fraud prevention).
+We retain data as long as needed to provide the App and related services.
+
+- **Account deletion**: You may request deletion of your account and associated data by contacting us.  
+- **Some retention**: Certain information may be retained where required by law or for legitimate purposes (for example, security, abuse prevention, or backup integrity) and then deleted or de-identified when no longer needed.
 
 ---
 
 ## 8. Security
 
-We use reasonable safeguards designed to protect your information. However, no method of transmission or storage over the internet or on a device is 100% secure.
+We use reasonable administrative, technical, and organizational safeguards designed to protect your information. However, no method of transmission or storage is 100% secure, and we cannot guarantee absolute security.
 
 ---
 
 ## 9. Children’s Privacy
 
-The App is not intended for children under the age required by local law to consent to data processing. If you believe a child has provided personal information through the App, please contact us so we can request or process deletion as appropriate.
+Daily Cura is not intended for children under the age required by local law to consent to data processing. If you believe a child has provided personal information through the App, contact us and we will take appropriate steps to delete it.
 
 ---
 
 ## 10. Changes to This Policy
 
-We may update this Privacy Policy from time to time. We will indicate the “Last updated” date at the top. Your continued use of the App after an update means you accept the updated policy.
+We may update this Privacy Policy from time to time. We will update the “Last updated” date at the top. Continued use of the App after changes means you accept the updated policy.
 
 ---
 
